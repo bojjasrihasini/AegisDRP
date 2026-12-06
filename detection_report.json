@@ -1,0 +1,438 @@
+{
+  "brand": {
+    "name": "Apex Financial",
+    "domains": [
+      "apexfinancial.com",
+      "apexfin.io"
+    ],
+    "social_accounts": [
+      "ApexFinancial",
+      "apexfinancial",
+      "apex-financial",
+      "ApexFinancialOfficial"
+    ],
+    "apps": [
+      "com.apexfin.mobile",
+      "id1598234120"
+    ]
+  },
+  "summary": {
+    "total_scanned": 15,
+    "total_flagged": 7,
+    "total_excluded_official": 4,
+    "critical_threats": 7,
+    "high_threats": 0,
+    "medium_threats": 0,
+    "low_risk": 4
+  },
+  "source_statuses": [
+    {
+      "source": "X / Twitter Public Stream",
+      "platform": "social_media",
+      "status": "OPERATIONAL",
+      "error": null,
+      "items_processed": 5
+    },
+    {
+      "source": "Instagram Graph Ingestion",
+      "platform": "social_media",
+      "status": "OPERATIONAL",
+      "error": null,
+      "items_processed": 3
+    },
+    {
+      "source": "Google Play Store Crawler",
+      "platform": "app_store",
+      "status": "OPERATIONAL",
+      "error": null,
+      "items_processed": 4
+    },
+    {
+      "source": "Apple App Store RSS Feed",
+      "platform": "app_store",
+      "status": "OPERATIONAL",
+      "error": null,
+      "items_processed": 3
+    },
+    {
+      "source": "TikTok Public Graph API",
+      "platform": "social_media",
+      "status": "UNAVAILABLE",
+      "error": "TikTok Public Graph API unavailable: HTTP 429 Too Many Requests: Rate limit exceeded on endpoint /v2/search/user",
+      "items_processed": 0
+    },
+    {
+      "source": "Threads API Feed",
+      "platform": "social_media",
+      "status": "UNAVAILABLE",
+      "error": "Threads API Feed unavailable: HTTP 503 Service Temporarily Unavailable: Upstream provider gateway timeout",
+      "items_processed": 0
+    }
+  ],
+  "detections": [
+    {
+      "candidate_id": "tw-001",
+      "candidate_name": "Apex Financial",
+      "candidate_identifier": "@ApexFinancial",
+      "platform": "twitter",
+      "asset_type": "social_account",
+      "is_official_excluded": true,
+      "risk_level": "EXCLUDED",
+      "composite_risk_score": 0,
+      "matched_official_asset": "Matches official verified Twitter handle: @ApexFinancial",
+      "signals": [],
+      "recommended_action": "WHITELISTED: Official organization asset. Excluded from threat scoring."
+    },
+    {
+      "candidate_id": "tw-002",
+      "candidate_name": "Apex FinanciaI Customer Care",
+      "candidate_identifier": "@ApexFinanciaI",
+      "platform": "twitter",
+      "asset_type": "social_account",
+      "is_official_excluded": false,
+      "risk_level": "CRITICAL",
+      "composite_risk_score": 100,
+      "matched_official_asset": "Official @ApexFinancial on Twitter",
+      "signals": [
+        {
+          "code": "HIGH_FUZZY_SIMILARITY",
+          "label": "High Name Similarity",
+          "score": 0.9230769230769231,
+          "description": "String similarity score of 92% to 'Apex Financial'."
+        },
+        {
+          "code": "LOOKALIKE_HANDLE_SQUATTING",
+          "label": "Handle Squatting / Lookalike Handle",
+          "score": 0.9230769230769231,
+          "description": "Handle '@ApexFinanciaI' has 92% similarity to official @ApexFinancial."
+        },
+        {
+          "code": "LOGO_IDENTICAL_MATCH",
+          "label": "Identical Brand Logo Reuse",
+          "score": 1.0,
+          "description": "Exact perceptual visual hash match (100% resemblance to official brand logo)."
+        },
+        {
+          "code": "MALICIOUS_CALL_TO_ACTION",
+          "label": "Scam / Phishing Call-to-Action",
+          "score": 0.9,
+          "description": "Bio/description advertises high-risk solicitations: 'send dm for support'."
+        },
+        {
+          "code": "FALSE_OFFICIAL_CLAIM",
+          "label": "False Official Endorsement Claim",
+          "score": 0.92,
+          "description": "Candidate explicitly claims to be the official brand channel without authorization."
+        }
+      ],
+      "recommended_action": "IMMEDIATE TAKEDOWN: High-confidence active impersonator. Submit takedown to platform abuse desk."
+    },
+    {
+      "candidate_id": "tw-003",
+      "candidate_name": "Ap3x Financial Updates",
+      "candidate_identifier": "@Ap3xFinancial",
+      "platform": "twitter",
+      "asset_type": "social_account",
+      "is_official_excluded": false,
+      "risk_level": "CRITICAL",
+      "composite_risk_score": 100,
+      "matched_official_asset": "Official @ApexFinancial on Twitter",
+      "signals": [
+        {
+          "code": "HIGH_FUZZY_SIMILARITY",
+          "label": "High Name Similarity",
+          "score": 0.9230769230769231,
+          "description": "String similarity score of 92% to 'Apex Financial'."
+        },
+        {
+          "code": "LOOKALIKE_HANDLE_SQUATTING",
+          "label": "Handle Squatting / Lookalike Handle",
+          "score": 0.9230769230769231,
+          "description": "Handle '@Ap3xFinancial' has 92% similarity to official @ApexFinancial."
+        },
+        {
+          "code": "LOGO_VISUAL_MIMICRY",
+          "label": "High Logo Visual Resemblance",
+          "score": 0.96875,
+          "description": "Visual perceptual similarity of 96% (Hamming distance: 2/64)."
+        },
+        {
+          "code": "MALICIOUS_CALL_TO_ACTION",
+          "label": "Scam / Phishing Call-to-Action",
+          "score": 0.9,
+          "description": "Bio/description advertises high-risk solicitations: 'airdrop'."
+        }
+      ],
+      "recommended_action": "IMMEDIATE TAKEDOWN: High-confidence active impersonator. Submit takedown to platform abuse desk."
+    },
+    {
+      "candidate_id": "tw-004",
+      "candidate_name": "Apex Financial Support Desk",
+      "candidate_identifier": "@ApexSupportDesk",
+      "platform": "twitter",
+      "asset_type": "social_account",
+      "is_official_excluded": false,
+      "risk_level": "CRITICAL",
+      "composite_risk_score": 100,
+      "matched_official_asset": "Brand Name 'Apex Financial'",
+      "signals": [
+        {
+          "code": "HIGH_RISK_AFFIX_KEYWORD",
+          "label": "High-Risk Affix Keyword Added",
+          "score": 0.88,
+          "description": "Contains brand name combined with suspicious impersonator keywords: support, desk."
+        },
+        {
+          "code": "BRAND_NAME_EMBEDDED",
+          "label": "Brand Name Fully Embedded",
+          "score": 0.75,
+          "description": "The exact brand string 'Apex Financial' is contained inside 'Apex Financial Support Desk'."
+        },
+        {
+          "code": "LOGO_IDENTICAL_MATCH",
+          "label": "Identical Brand Logo Reuse",
+          "score": 1.0,
+          "description": "Exact perceptual visual hash match (100% resemblance to official brand logo)."
+        },
+        {
+          "code": "FALSE_OFFICIAL_CLAIM",
+          "label": "False Official Endorsement Claim",
+          "score": 0.92,
+          "description": "Candidate explicitly claims to be the official brand channel without authorization."
+        }
+      ],
+      "recommended_action": "IMMEDIATE TAKEDOWN: High-confidence active impersonator. Submit takedown to platform abuse desk."
+    },
+    {
+      "candidate_id": "tw-005",
+      "candidate_name": "Apex Mountain Hiking Club",
+      "candidate_identifier": "@ApexMountainHike",
+      "platform": "twitter",
+      "asset_type": "social_account",
+      "is_official_excluded": false,
+      "risk_level": "LOW",
+      "composite_risk_score": 0,
+      "matched_official_asset": null,
+      "signals": [],
+      "recommended_action": "BENIGN: No brand impersonation signals detected."
+    },
+    {
+      "candidate_id": "ig-001",
+      "candidate_name": "Apex Financial",
+      "candidate_identifier": "@apexfinancial",
+      "platform": "instagram",
+      "asset_type": "social_account",
+      "is_official_excluded": true,
+      "risk_level": "EXCLUDED",
+      "composite_risk_score": 0,
+      "matched_official_asset": "Matches official verified Instagram handle: @apexfinancial",
+      "signals": [],
+      "recommended_action": "WHITELISTED: Official organization asset. Excluded from threat scoring."
+    },
+    {
+      "candidate_id": "ig-002",
+      "candidate_name": "apex_financial_rewards",
+      "candidate_identifier": "@apex_financial_rewards",
+      "platform": "instagram",
+      "asset_type": "social_account",
+      "is_official_excluded": false,
+      "risk_level": "CRITICAL",
+      "composite_risk_score": 100,
+      "matched_official_asset": "Brand Name 'Apex Financial'",
+      "signals": [
+        {
+          "code": "BRAND_NAME_EMBEDDED",
+          "label": "Brand Name Fully Embedded",
+          "score": 0.7878787878787878,
+          "description": "The exact brand string 'Apex Financial' is contained inside 'apex_financial_rewards'."
+        },
+        {
+          "code": "HIGH_RISK_AFFIX_KEYWORD",
+          "label": "High-Risk Affix Keyword Added",
+          "score": 0.88,
+          "description": "Contains brand name combined with suspicious impersonator keywords: rewards."
+        },
+        {
+          "code": "LOGO_IDENTICAL_MATCH",
+          "label": "Identical Brand Logo Reuse",
+          "score": 1.0,
+          "description": "Exact perceptual visual hash match (100% resemblance to official brand logo)."
+        },
+        {
+          "code": "MALICIOUS_CALL_TO_ACTION",
+          "label": "Scam / Phishing Call-to-Action",
+          "score": 0.9,
+          "description": "Bio/description advertises high-risk solicitations: 'claim bonus, giveaway'."
+        }
+      ],
+      "recommended_action": "IMMEDIATE TAKEDOWN: High-confidence active impersonator. Submit takedown to platform abuse desk."
+    },
+    {
+      "candidate_id": "ig-003",
+      "candidate_name": "Apex Predator Fitness",
+      "candidate_identifier": "@apexpredatorfit",
+      "platform": "instagram",
+      "asset_type": "social_account",
+      "is_official_excluded": false,
+      "risk_level": "LOW",
+      "composite_risk_score": 0,
+      "matched_official_asset": null,
+      "signals": [],
+      "recommended_action": "BENIGN: No brand impersonation signals detected."
+    },
+    {
+      "candidate_id": "gp-001",
+      "candidate_name": "Apex Mobile Banking",
+      "candidate_identifier": "com.apexfin.mobile",
+      "platform": "google_play",
+      "asset_type": "mobile_app",
+      "is_official_excluded": true,
+      "risk_level": "EXCLUDED",
+      "composite_risk_score": 0,
+      "matched_official_asset": "Matches official Google_play App: ID=com.apexfin.mobile, Publisher='Apex Financial Technologies Ltd.'",
+      "signals": [],
+      "recommended_action": "WHITELISTED: Official organization asset. Excluded from threat scoring."
+    },
+    {
+      "candidate_id": "gp-002",
+      "candidate_name": "Apex Financial: Mobile Fast Wallet",
+      "candidate_identifier": "com.apex.fastwallet.bonus",
+      "platform": "google_play",
+      "asset_type": "mobile_app",
+      "is_official_excluded": false,
+      "risk_level": "CRITICAL",
+      "composite_risk_score": 100,
+      "matched_official_asset": "Official App 'Apex Mobile Banking' (com.apexfin.mobile)",
+      "signals": [
+        {
+          "code": "HIGH_RISK_AFFIX_KEYWORD",
+          "label": "High-Risk Affix Keyword Added",
+          "score": 0.88,
+          "description": "Contains brand name combined with suspicious impersonator keywords: wallet."
+        },
+        {
+          "code": "UNAUTHORIZED_PUBLISHER",
+          "label": "Unauthorized App Developer/Publisher",
+          "score": 0.95,
+          "description": "Published by 'Apex FastFin Dev Studio Ltd.' instead of authorized publisher 'Apex Financial Technologies Ltd.'."
+        },
+        {
+          "code": "LOGO_IDENTICAL_MATCH",
+          "label": "Identical Brand Logo Reuse",
+          "score": 1.0,
+          "description": "Exact perceptual visual hash match (100% resemblance to official brand logo)."
+        },
+        {
+          "code": "MALICIOUS_CALL_TO_ACTION",
+          "label": "Scam / Phishing Call-to-Action",
+          "score": 0.9,
+          "description": "Bio/description advertises high-risk solicitations: 'claim bonus'."
+        }
+      ],
+      "recommended_action": "IMMEDIATE TAKEDOWN: High-confidence active impersonator. Submit takedown to platform abuse desk."
+    },
+    {
+      "candidate_id": "gp-003",
+      "candidate_name": "Apex Mobile Banking - Pro Security",
+      "candidate_identifier": "com.apexfin.security.update",
+      "platform": "google_play",
+      "asset_type": "mobile_app",
+      "is_official_excluded": false,
+      "risk_level": "CRITICAL",
+      "composite_risk_score": 99,
+      "matched_official_asset": "Official App 'Apex Mobile Banking' (com.apexfin.mobile)",
+      "signals": [
+        {
+          "code": "UNAUTHORIZED_PUBLISHER",
+          "label": "Unauthorized App Developer/Publisher",
+          "score": 0.95,
+          "description": "Published by 'Global Mobile Security Devs' instead of authorized publisher 'Apex Financial Technologies Ltd.'."
+        },
+        {
+          "code": "LOGO_VISUAL_MIMICRY",
+          "label": "High Logo Visual Resemblance",
+          "score": 0.921875,
+          "description": "Visual perceptual similarity of 92% (Hamming distance: 5/64)."
+        }
+      ],
+      "recommended_action": "IMMEDIATE TAKEDOWN: High-confidence active impersonator. Submit takedown to platform abuse desk."
+    },
+    {
+      "candidate_id": "gp-004",
+      "candidate_name": "Apex 3D Mountain Climber",
+      "candidate_identifier": "com.peakgames.apexclimber",
+      "platform": "google_play",
+      "asset_type": "mobile_app",
+      "is_official_excluded": false,
+      "risk_level": "LOW",
+      "composite_risk_score": 0,
+      "matched_official_asset": null,
+      "signals": [],
+      "recommended_action": "BENIGN: No brand impersonation signals detected."
+    },
+    {
+      "candidate_id": "ios-001",
+      "candidate_name": "Apex Mobile Banking",
+      "candidate_identifier": "id1598234120",
+      "platform": "apple_appstore",
+      "asset_type": "mobile_app",
+      "is_official_excluded": true,
+      "risk_level": "EXCLUDED",
+      "composite_risk_score": 0,
+      "matched_official_asset": "Matches official Apple_appstore App: ID=id1598234120, Publisher='Apex Financial Technologies Ltd.'",
+      "signals": [],
+      "recommended_action": "WHITELISTED: Official organization asset. Excluded from threat scoring."
+    },
+    {
+      "candidate_id": "ios-002",
+      "candidate_name": "Apex Financial Support & Verification",
+      "candidate_identifier": "id9823471011",
+      "platform": "apple_appstore",
+      "asset_type": "mobile_app",
+      "is_official_excluded": false,
+      "risk_level": "CRITICAL",
+      "composite_risk_score": 100,
+      "matched_official_asset": "Official App 'Apex Mobile Banking' (id1598234120)",
+      "signals": [
+        {
+          "code": "HIGH_RISK_AFFIX_KEYWORD",
+          "label": "High-Risk Affix Keyword Added",
+          "score": 0.88,
+          "description": "Contains brand name combined with suspicious impersonator keywords: support, verification."
+        },
+        {
+          "code": "UNAUTHORIZED_PUBLISHER",
+          "label": "Unauthorized App Developer/Publisher",
+          "score": 0.95,
+          "description": "Published by 'FinTech Cloud Apps Inc.' instead of authorized publisher 'Apex Financial Technologies Ltd.'."
+        },
+        {
+          "code": "LOGO_IDENTICAL_MATCH",
+          "label": "Identical Brand Logo Reuse",
+          "score": 1.0,
+          "description": "Exact perceptual visual hash match (100% resemblance to official brand logo)."
+        },
+        {
+          "code": "FALSE_OFFICIAL_CLAIM",
+          "label": "False Official Endorsement Claim",
+          "score": 0.92,
+          "description": "Candidate explicitly claims to be the official brand channel without authorization."
+        }
+      ],
+      "recommended_action": "IMMEDIATE TAKEDOWN: High-confidence active impersonator. Submit takedown to platform abuse desk."
+    },
+    {
+      "candidate_id": "ios-003",
+      "candidate_name": "Pacific Regional Bank Mobile",
+      "candidate_identifier": "id1430992812",
+      "platform": "apple_appstore",
+      "asset_type": "mobile_app",
+      "is_official_excluded": false,
+      "risk_level": "LOW",
+      "composite_risk_score": 0,
+      "matched_official_asset": null,
+      "signals": [],
+      "recommended_action": "BENIGN: No brand impersonation signals detected."
+    }
+  ]
+}

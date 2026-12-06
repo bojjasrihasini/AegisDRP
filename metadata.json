@@ -1,0 +1,6 @@
+{
+  "name": "AegisDRP - Social & App Store Impersonation Defense",
+  "description": "Enterprise Digital Risk Protection (DRP) prototype for monitoring brand impersonation across social platforms and app stores with zero false-positives on official assets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
